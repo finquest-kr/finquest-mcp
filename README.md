@@ -1,5 +1,7 @@
 # FinQuest 국내 주식·채권 MCP (Korean Stocks & DART MCP Server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-finquest-kr-finquest-mcp-6e23ce3e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-finquest-kr-finquest-mcp-6e23ce3e)
+
 **실적이 왜 변했는지, 회사가 공시에 직접 쓴 문장으로 답하는 한국 주식 MCP 서버.**
 API 키·설치·로그인 없이 주소 하나로 Claude·ChatGPT·Claude Code·Cursor 에 연결합니다.
 
